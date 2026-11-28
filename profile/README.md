@@ -1,4 +1,10 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/DriveHorizon/.github/main/profile/icon.svg" alt="" width="72">
+
 # Drive Horizon
+
+</div>
 
 A navigation screen for Euro Truck Simulator 2 and American Truck
 Simulator. Proprietary, free to download and use.
