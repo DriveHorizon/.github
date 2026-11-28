@@ -16,3 +16,5 @@ only what `main` of the app does.
 
 Write in English. Answer the owner in the language that they write in, in a few short sentences: what changed, what you
 could not check, and what you propose next. Never open a GitHub issue.
+
+Change this file only when the owner asks.
