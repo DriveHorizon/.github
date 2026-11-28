@@ -14,5 +14,5 @@ only what `main` of the app does.
 
 ## Report
 
-Write in English. Tell the owner in a few short sentences what changed, what you could not check, and what you propose
-next. Never open a GitHub issue.
+Write in English. Answer the owner in the language that they write in, in a few short sentences: what changed, what you
+could not check, and what you propose next. Never open a GitHub issue.
