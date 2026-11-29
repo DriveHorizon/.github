@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "description": "Renovate rules shared by the Drive Horizon repositories",
-  "extends": ["config:best-practices", "group:allNonMajor"],
+  "extends": ["config:best-practices"],
   "timezone": "Europe/Paris",
   "schedule": ["* 0-5 * * 1"],
   "rebaseWhen": "conflicted",
@@ -27,13 +27,44 @@
     "semanticCommitType": "build",
     "semanticCommitScope": null,
     "automerge": true,
-    "schedule": ["* 0-5 * * 1"]
+    "schedule": ["* 0-5 1 * *"]
   },
   "packageRules": [
     {
       "matchPackageNames": ["*"],
       "semanticCommitType": "build",
       "semanticCommitScope": null
+    },
+    {
+      "description": "Each ecosystem gets one branch a week for the updates that keep the major version, so each runs CI once",
+      "matchCategories": ["js"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "npm packages"
+    },
+    {
+      "matchCategories": ["rust"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Rust crates"
+    },
+    {
+      "matchCategories": ["python"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Python packages"
+    },
+    {
+      "matchManagers": ["custom.regex"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "pinned tools"
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["minor", "patch", "digest"],
+      "groupName": "GitHub Actions"
+    },
+    {
+      "matchCategories": ["docker"],
+      "matchUpdateTypes": ["minor", "patch", "digest"],
+      "groupName": "Docker images"
     },
     {
       "description": "A major release waits longer, because its first patches often follow within two weeks",
@@ -46,6 +77,12 @@
       "matchDatasources": ["git-refs", "github-runners"],
       "minimumReleaseAge": null,
       "dependencyDashboardApproval": true
+    },
+    {
+      "description": "Renovate cannot date a new digest of the same image tag, and the wait would hold the update forever",
+      "matchDatasources": ["docker"],
+      "matchUpdateTypes": ["digest"],
+      "minimumReleaseAge": null
     },
     {
       "matchManagers": ["github-actions"],
