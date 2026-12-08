@@ -1,6 +1,6 @@
-<!-- The problem, as the player, the visitor or the developer meets it, in one to three sentences. -->
+<!-- The problem as a user sees it. One to three sentences. -->
 
-<!-- What you changed and why this way, in one to three sentences. Name the cause of a bug. Say what it does, not how the code does it: the diff shows the rest. -->
+<!-- What you changed and why. One to three sentences. For a bug, name the cause. -->
 
-Checked: <!-- what you ran or saw yourself, in one line -->
-Not checked: <!-- what the owner should try, or nothing -->
+Checked: <!-- What you ran or saw. One line. -->
+Not checked: <!-- What to try by hand, or nothing. -->
