@@ -1,6 +1,5 @@
-<!-- The problem, as the player, the visitor or the developer meets it, in one to three sentences. -->
-
-<!-- What you changed and why this way. Name the cause of a bug. Skip what the diff shows. -->
-
-Checked: <!-- what you ran or saw yourself -->
-Not checked: <!-- what the owner should try, or nothing -->
+<!--
+Open with what changed and why, in one to three sentences.
+Then structure the rest as this change needs: pick your own headings, keep each section short, and leave out what adds nothing.
+Name code only when the reader needs it to follow. Attach a before and after capture of a visible change.
+-->
