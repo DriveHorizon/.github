@@ -1,5 +1,6 @@
 <!--
-Open with what changed and why, in one to three sentences.
-Then structure the rest as this change needs: pick your own headings, keep each section short, and leave out what adds nothing.
-Name code only when the reader needs it to follow. Attach a before and after capture of a visible change.
+Say what changed and why in one to three sentences.
+Add headings and bullets only when the change needs more.
+Describe what it does, not how the code does it.
+Show a visible change with a before and after capture.
 -->
