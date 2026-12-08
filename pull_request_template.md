@@ -1,6 +1,5 @@
-<!-- The problem, as the player, the visitor or the developer meets it, in one to three sentences. -->
-
-<!-- What you changed and why this way. Name the cause of a bug. Skip what the diff shows. -->
-
-Checked: <!-- what you ran or saw yourself -->
-Not checked: <!-- what the owner should try, or nothing -->
+<!--
+Say what changed and why in one to three sentences.
+Add headings and bullets only when the change needs more.
+Describe what it does, not how the code does it.
+-->
