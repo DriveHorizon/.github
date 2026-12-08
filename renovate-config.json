@@ -27,7 +27,8 @@
     "semanticCommitType": "build",
     "semanticCommitScope": null,
     "automerge": true,
-    "schedule": ["* 0-5 1 * *"]
+    "schedule": ["* 0-5 1 * *"],
+    "minimumReleaseAge": null
   },
   "packageRules": [
     {
