@@ -1,3 +1,4 @@
-<!-- What changes and why, in one to three plain sentences, for someone who uses the app, the site or the tools. Say what it does, not how the code does it. -->
-
-<!-- What you checked, and what you could not, in one sentence. -->
+<!--
+What changes and why, in a few plain sentences. Describe the effect, not the code.
+If you could not check something, say what.
+-->
