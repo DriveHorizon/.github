@@ -22,4 +22,4 @@ jobs:
           persist-credentials: false
 
       - name: renovate-config-validator
-        run: npx --yes --package renovate@45.32.2 -- renovate-config-validator --strict --no-global renovate-config.json
+        run: npx --yes --package renovate@45.44.5 -- renovate-config-validator --strict --no-global renovate-config.json
